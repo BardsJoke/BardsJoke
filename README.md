@@ -1,16 +1,29 @@
-## Hi there 👋
+### ✦ Приятно видеть вас на моей страничке :)
+**Я развиваюсь в веб-разработке, немного в ML**
 
-<!--
-**BardsJoke/BardsJoke** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### ✦ Стек и инструменты
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Backend & Базы данных**
+<p>
+  <img src="https://shields.io" alt="Python" />
+  <img src="https://shields.io" alt="Django" />
+  <img src="https://shields.io" alt="Wagtail" />
+  <img src="https://shields.io" alt="PostgreSQL" />
+</p>
+
+**Frontend (база и вёрстка)**
+<p>
+  <img src="https://shields.io" alt="HTML5" />
+  <img src="https://shields.io" alt="CSS3" />
+  <img src="https://shields.io" alt="JavaScript" />
+</p>
+
+**Инструменты**
+<p>
+  <img src="https://shields.io" alt="uv" />
+  <img src="https://shields.io" alt="Git" />
+  <img src="https://shields.io" alt="VS Code" />
+</p>
+
